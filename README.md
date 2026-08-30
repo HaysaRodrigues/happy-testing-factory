@@ -53,3 +53,4 @@
 ### Auxiliary Tools
 ###### Tools that makes our work easier.
 1. [ngrok](https://ngrok.com/)
+2. [Agent QA](https://github.com/vostride/agent-qa) - CLI and MCP tool for natural-language web and mobile regression testing, with execution memory and adaptation to UI changes. Source-available under FSL-1.1-ALv2; each release converts to Apache-2.0 after two years.
